@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+      <html>
+            <head>
+                  <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+                  <div class="wrapper">
+                        <div class="txt">
+                              <h1>Tip calculator</h1>
+                              <p>Enter the bill amount and tip percentage to calculate the total</p>
+                        </div>
+                        
+                        <div class="billamount">
+                              <label>Bill amount</label>
+                              <input type="number" id="billAmount" required>
+                        </div>
+
+                        <div class="tippercentage">
+                              <label>Tip percentage</label>
+                              <input type="number" id="tipPercentage" required>
+                        </div>
+                        <div class="results">
+                              <button type="submit" onclick="calculateTip()">Calculate</button>
+                              <p id="finalText">Total: </p>
+                        </div>
+                        
+                  </div>
+            </body>
+
+             <script src="theory.js"></script>
+      </html>
